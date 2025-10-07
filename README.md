@@ -18,7 +18,7 @@ I’m a passionate IT student learning in a new country and language, building r
 --- 
 
 ### 🚀 Projects
-Check out my repositories to see my coding journey — from creative web pages to practical assignments like *LokaJob* and other projects showing my growth in software development.  
+Check out my repositories to see my coding journey from creative web pages to practical assignments like *LokaJob* and other projects showing my growth in software development.  
 
 ---
 
