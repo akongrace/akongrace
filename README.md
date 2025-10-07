@@ -34,6 +34,5 @@ I love clean, beautiful code and enjoy designing pages that mix tech and creativ
 > 💫 “Keep glowing, keep coding — one line at a time.”  
 
 ---
-
 ### 📊 GitHub Stats
 ![Akon's GitHub stats](https://github-readme-stats.vercel.app/api?username=YourGitHubUsername&show_icons=true&theme=radical)
