@@ -23,7 +23,7 @@ Check out my repositories to see my coding journey from creative web pages to pr
 ---
 
 ### 🌐 Connect with Me
-- 💼 [LinkedIn](https://linkedin.com/in/akon-grace-mn)    
+- 💼 [LinkedIn](http://linkedin.com/in/akon-grace-mn)    
 - ✉ Email: akongracemajoknhial@email.com  
 
 ---
